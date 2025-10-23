@@ -1,0 +1,19 @@
+{
+  "name": "ai-chat-assistant",
+  "version": "1.0.0",
+  "description": "AI聊天助手单页面应用",
+  "main": "index.html",
+  "scripts": {
+    "build": "mkdir -p public && cp index.html styles.css script.js public/"
+  },
+  "keywords": [
+    "ai",
+    "chat",
+    "assistant",
+    "spa",
+    "javascript",
+    "css"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
